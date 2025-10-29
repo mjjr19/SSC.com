@@ -73,7 +73,9 @@ html {
 
 .logo-image {
     height: 50px;
-    width: auto;
+    width: 50px;
+    border-radius: 50%;
+    object-fit: cover;
     transition: all 0.3s ease;
 }
 
